@@ -1,0 +1,56 @@
+{
+  "name": "dsh-im",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness 统一 IM 渠道插件：整合飞书/企业微信/微信/QQ/钉钉，提供会话路由、远程审批、主动推送与统一适配器 SDK。",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "im",
+    "feishu",
+    "wecom",
+    "weixin",
+    "qqbot",
+    "dingtalk",
+    "bot"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@deepseek-ai/schemastery": "^3.18.1"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-session": "^0.1.0-rc.6",
+    "@deepseek-ai/dsh-user-approval": "^0.1.0-rc.6"
+  },
+  "dsh": {
+    "bundle": {
+      "id": "dsh-im",
+      "name": "dsh-im",
+      "description": "统一 IM 渠道插件（飞书/企微/微信/QQ/钉钉）",
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "packageManager": "pnpm@11.15.1+sha512.81350b07e53c9538a02f1f2303b4290fa2d7be04e56e2a970c4cc4b417dc761de196edabd49d55c7dc9580db81007c44143e4e3d7e462b3000d23c255122d065"
+}

@@ -1,0 +1,8 @@
+# dsh-im bundle patch layer.
+# Inserts the plugin row by package name so Node module resolution finds it
+# once the bundle is installed into the profile.
+- insert:
+  - id: dsh-im
+    name: dsh-im
+    disabled: true
+    config: {}

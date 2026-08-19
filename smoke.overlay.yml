@@ -1,0 +1,11 @@
+- id: dsh-im
+  name: dsh-im
+  disabled: false
+  config:
+    http:
+      host: '127.0.0.1'
+      port: 18080
+    adapters:
+      mock:
+        enabled: true
+        port: 19090

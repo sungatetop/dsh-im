@@ -1,0 +1,10 @@
+node_modules/
+release/
+*.tgz
+pnpm-lock.yaml
+
+# 本地开发/运行产物
+web-boot.log
+web-dom.html
+*.log
+.overlay/
